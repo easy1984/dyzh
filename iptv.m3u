@@ -61,3 +61,69 @@ http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227615/index.m3u8?rrsip=lt
 http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227618/index.m3u8?rrsip=ltcottcdnfh.ln.chinamobile.com&zoneoffset=0&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%2C10500006445545%2C223.102.98.238%2C20260110024634%2CLNLW-H265-3500k-1080P-chongqingstv%2C10001004046892%2C-1%2C0%2C1%2C-1%2C%2C2%2CYDTV%2C%2C%2C2%2C%2C429376667%2CEND&GuardEncType=2&it=H4sIAAAAAAAAAE2OywrCMBRE_ybLkDQ-6iKriiBIFFrdyk16E4tpo0kr-Pe2pQuXM5wzTB_B4HEv7ZppwXK-YtyurBA7wxEF07k2fCeMJgnfKsiMGPC-6ZwK9aTdyuLOtxnNNpRTnuekmvYOHpxkM6qGVmNcwuiVGD-NQVknSz-QKDgX0UHfhI5ePHyv0S8IwWr51g3ek34KFaTnWJAHpCK0L4hYn4KbOWnBJyQvME9wqKDFP-8c6_HED6gKdZXsAAAA
 #EXTINF:-1 tvg-id="43" tvg-name="广西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangxi.png" group-title="地方卫视",广西卫视
 http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227625/index.m3u8?rrsip=ltcottcdnfh.ln.chinamobile.com&zoneoffset=0&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%2C10500006445545%2C223.102.132.229%2C20260110061314%2CLNLW-H265-3500k-1080P-guangxistv%2C10001004046892%2C-1%2C0%2C1%2C-1%2C%2C2%2CYDTV%2C%2C%2C2%2C%2C429376673%2CEND&GuardEncType=2&it=H4sIAAAAAAAAAE2OQQ6CMBREb9NlY0uluOhKY2Ji0AR0az7lUwmFYgsk3l4gLFzO5L3JDB40Xk5KSCEQOSZSxmKv8cAq4DouCiGjJEoSEvCTOsWJBmvrzqSuXLRndnwxySmPKaOMkXyZO1swareS6dgW6Lcwaxn6qdaoylDRCQIFYzwaGGrX0buF78PbDSGYb9e60VoyLCGH0MwFeUM4urYHj-XVmZVTFdiApAfdgMEUWvzzbr6cT_wARR_m3esAAAA
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="http://192.168.1.105:1905/840120/logo-cache/9fca1dd949dc3ac7be35.png?v=1792403899586&from=source" catchup="none" group-title="香港",凤凰资讯
+http://192.168.1.105:1905/840120/fengshows-info.flv
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="http://192.168.1.105:1905/840120/logo-cache/17a2a0bdc9150400e64b.png?v=1792403899586&from=source" catchup="none" group-title="香港",凤凰中文
+http://192.168.1.105:1905/840120/fengshows-chinese.flv
+#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="http://192.168.1.105:1905/840120/logo-cache/0ed1631cad44391e486c.png?v=1792403899586&from=source" catchup="none" group-title="香港",凤凰香港
+http://192.168.1.105:1905/840120/fengshows-hongkong.flv
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="http://192.168.1.105:1905/logo-cache/3f439efdd8333cbd565d.webp?v=1796133157394&from=source" group-title="地方卫视",江西卫视
+http://192.168.1.105:1905/783847495
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="http://192.168.1.105:1905/logo-cache/805349f14246a73c5e8c.webp?v=1796133157394&from=source" group-title="地方卫视",陕西卫视
+http://192.168.1.105:1905/738910838
+#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="http://192.168.1.105:1905/logo-cache/14b31d569e38a3c8f2e3.webp?v=1796133157394&from=source" group-title="地方卫视",大湾区卫视
+http://192.168.1.105:1905/608917627
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="http://192.168.1.105:1905/logo-cache/879bf6f2c67991817763.webp?v=1796133157394&from=source" group-title="地方卫视",青海卫视
+http://192.168.1.105:1905/947472506
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="http://192.168.1.105:1905/logo-cache/aef7780bb671b1f2f3c8.webp?v=1796133157394&from=source" group-title="地方卫视",东南卫视
+http://192.168.1.105:1905/849116810
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="http://192.168.1.105:1905/logo-cache/13f28d02923ad31b1678.webp?v=1796133157394&from=source" group-title="地方卫视",海南卫视
+http://192.168.1.105:1905/947472502
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="http://192.168.1.105:1905/logo-cache/c7bfcdd2c2604dff7996.webp?v=1796133157394&from=source" group-title="地方卫视",宁夏卫视
+http://192.168.1.105:1905/738910535
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="http://192.168.1.105:1905/logo-cache/76d0e9e64c60ece02ae2.webp?v=1796133157394&from=source" group-title="地方卫视",三沙卫视
+http://192.168.1.105:1905/961023778
+#EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="http://192.168.1.105:1905/logo-cache/6e4a20357d7fd982d983.webp?v=1796133157394&from=source" group-title="地方卫视",中国农林卫视
+http://192.168.1.105:1905/956904896
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="http://192.168.1.105:1905/logo-cache/40368f8eb30d2e0c333f.webp?v=1796133157394&from=source" group-title="地方卫视",兵团卫视
+http://192.168.1.105:1905/956923145
+#EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" tvg-logo="http://192.168.1.105:1905/logo-pack/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png?v=4ef167dc0d" group-title="地方卫视",湖南卫视4K
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="http://192.168.1.105:1905/logo-pack/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png?v=0aaa78a90a" group-title="地方卫视",浙江卫视4K
+http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+#EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="http://192.168.1.105:1905/logo-cache/5809d958fecaa0daf94a.png?v=1796133157394&from=source" catchup="none" group-title="香港",香港卫视
+http://192.168.1.105:1905/relay/hkstv-live.m3u8
+#EXTINF:-1 tvg-id="TVB1" tvg-name="TVB1" tvg-logo="http://192.168.1.105:1905/logo-cache/7ffccbceaa693499c98c.png?v=1795962186739&from=source" group-title="香港",TVB1
+https://cdn6.cc.cd/163189/tvb1
+#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" group-title="香港",明珠台
+https://cdn.qd.je/163189/mzt
+#EXTINF:-1 tvg-id="TVB新闻" tvg-name="TVB新闻" group-title="香港",TVB新闻
+https://cdn6.cc.cd/163189/wxxw
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="http://192.168.1.105:1905/logo-cache/aa45024ce9b2b274ee9a.jpg?v=1795962186739&from=source" group-title="香港",无线新闻台
+https://cdn6.cc.cd/163189/wxxwt
+#EXTINF:-1 tvg-id="TVB娱乐新闻台" tvg-name="TVB娱乐新闻台" tvg-logo="http://192.168.1.105:1905/logo-cache/3e416639648e88192927.png?v=1795962186739&from=source" group-title="香港",TVB娱乐新闻台
+https://cdn6.cc.cd/163189/ylxw
+#EXTINF:-1 tvg-id="TVBPlus" tvg-name="TVBPlus" group-title="香港",TVBPlus
+https://cdn3.indevs.in/stream/tvb/tvbp/
+#EXTINF:-1 tvg-id="HOY TV" tvg-name="HOY TV" group-title="香港",HOY TV
+https://cdn.qd.je/163189/hoy
+#EXTINF:-1 tvg-id="HOY资讯台" tvg-name="HOY资讯台" tvg-logo="http://192.168.1.105:1905/logo-cache/8542bb9520ab5e52b361.png?v=1795962186739&from=source" group-title="香港",HOY资讯台
+https://cdn.qd.je/163189/hoy78
+#EXTINF:-1 tvg-id="NOW新闻台" tvg-name="NOW新闻台" tvg-logo="http://192.168.1.105:1905/logo-cache/cf306d3ad7468c2c2ef3.png?v=1795962186739&from=source" group-title="香港",NOW新闻台
+https://cdn.qd.je/163189/now
+#EXTINF:-1 tvg-id="RTHK31" tvg-name="RTHK31" tvg-logo="http://192.168.1.105:1905/logo-cache/f84130118f0843960f5a.png?v=1795962186739&from=source" group-title="香港",RTHK31
+https://cdn.qd.je/163189/rthk31
+#EXTINF:-1 tvg-id="RTHK32" tvg-name="RTHK32" tvg-logo="http://192.168.1.105:1905/logo-cache/9465a399e282da172d7f.png?v=1795962186739&from=source" group-title="香港",RTHK32
+https://cdn.qd.je/163189/rthk32
+#EXTINF:-1 tvg-id="翡翠北美台" tvg-name="翡翠北美台" tvg-logo="http://192.168.1.105:1905/logo-cache/090b7c854974d478bb56.png?v=1795962186739&from=source" group-title="香港",翡翠北美台
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1
+#EXTINF:-1 tvg-id="华丽翡翠台" tvg-name="华丽翡翠台" tvg-logo="http://192.168.1.105:1905/logo-cache/090b7c854974d478bb56.png?v=1795962186739&from=source" group-title="香港",华丽翡翠台
+http://php.jdshipin.com/TVOD/iptv.php?id=huali2
+#EXTINF:-1 tvg-id="耀才财经" tvg-name="耀才财经" tvg-logo="http://192.168.1.105:1905/logo-pack/%E8%80%80%E6%89%8D%E8%B4%A2%E7%BB%8F.png?v=7ded5f734b" group-title="香港",耀才财经
+https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
+#EXTINF:-1 tvg-id="台視" tvg-name="台視" tvg-logo="http://192.168.1.105:1905/logo-pack/%E5%8F%B0%E8%A7%86%E9%AB%98%E6%B8%85.png?v=b184945fb1" group-title="台湾",台視
+http://211.72.174.95:8112/0.ts
+#EXTINF:-1 tvg-id="民視" tvg-name="民視" tvg-logo="http://192.168.1.105:1905/logo-pack/%E6%B0%91%E8%A7%86%E9%AB%98%E6%B8%85.png?v=b78ca0d72e" group-title="台湾",民視
+http://211.72.174.95:8115/0.ts
+#EXTINF:-1 tvg-id="公視" tvg-name="公視" tvg-logo="http://192.168.1.105:1905/logo-pack/%E5%85%AC%E8%A7%86%E9%AB%98%E6%B8%85.png?v=07beafe78f" group-title="台湾",公視
+http://211.72.174.95:8116/0.ts
