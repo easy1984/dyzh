@@ -19,6 +19,38 @@ http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227531/index.m3u8?rrsip=lt
 http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227559/index.m3u8?rrsip=ltcottcdnfh.ln.chinamobile.com&zoneoffset=0&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%2C10500006445545%2C223.102.98.238%2C20260110010701%2CLNLW-H265-3500k-1080P-cctv9%2C10001004046892%2C-1%2C0%2C1%2C-1%2C%2C2%2CYDTV%2C%2C%2C2%2C%2C429353470%2CEND&GuardEncType=2&it=H4sIAAAAAAAAAE2OQQrCMBREb5NlSBNr6yIrRRCkCq1u5Sf5icW0qUkVvL2tdOFyhveGGSNoPOykLZgSpcrtmomVULZkeWnACpNvtBbASMJnFSQnGrxve1cFM2vXenvLCk75mmZ0xUkzz-09OMl-ZPXqFMYlTFqN8d1qlCZZ-oZEwbmIDsY29PTs4XOJfkEINsu1_uU9GefQQHpMBblD2oZugIjmGNyPkxZ8QjKAfoDDCjr8807RTCe-jc5-3usAAAA
 #EXTINF:-1 tvg-id="11" tvg-name="CCTV10" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV10.png" group-title="中央卫视",CCTV10
 http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227562/index.m3u8?rrsip=ltcottcdnfh.ln.chinamobile.com&zoneoffset=0&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%2C10500006445545%2C223.102.98.238%2C20260110010705%2CLNLW-H265-3500k-1080P-cctv10%2C10001004046892%2C-1%2C0%2C1%2C-1%2C%2C2%2CYDTV%2C%2C%2C2%2C%2C429353494%2CEND&GuardEncType=2&it=H4sIAAAAAAAAAE2OwarCMBRE_ybLkNxWXWWlCMKjCla3Mia3ecW00aQK_r2tdOFyhnOGGRIs7zamWJDWBZoVKS61W6DQisnCNYpIlVpkflTRkLAIoe19Fd2knY_ri16RpKXUsiRRT3PbAG_Ul6ye3ZXTHEbtyOnVWjYuN_KFLOF9Yo-hjb08BLxPKcyI4Hq-1j9DEMMUauTbWIh_5HXs7kjs_qL_cqZByCzusDd4rtDxj7dPbjzxAQqFOjXrAAAA
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV11.png" group-title="中央卫视",CCTV11
+http://192.168.1.105:1905/667987558
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV12.png" group-title="中央卫视",CCTV12
+http://192.168.1.105:1905/673168185
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV13.png" group-title="中央卫视",CCTV13
+http://192.168.1.105:1905/608807423
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV14.png" group-title="中央卫视",CCTV14
+http://192.168.1.105:1905/624878440
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV15.png" group-title="中央卫视",CCTV15
+http://192.168.1.105:1905/673168223
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV16.png" group-title="中央卫视",CCTV16
+http://go.bkpcp.top/mg/cctv16
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV17.png" group-title="中央卫视",CCTV17
+http://192.168.1.105:1905/673168256
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5%2B.png" group-title="中央卫视",CCTV5+
+http://192.168.1.105:1905/641886773
+#EXTINF:-1 tvg-id="CCTV4欧洲" tvg-name="CCTV4欧洲" tvg-logo="http://192.168.1.105:1905/logo-cache/620232e6daad0410b032.webp?v=1796133157394&from=source" group-title="中央卫视",CCTV4欧洲
+http://192.168.1.105:1905/608807419
+#EXTINF:-1 tvg-id="CCTV4美洲" tvg-name="CCTV4美洲" tvg-logo="http://192.168.1.105:1905/logo-cache/d4073a292c02e77ee444.webp?v=1796133157394&from=source" group-title="中央卫视",CCTV4美洲
+http://192.168.1.105:1905/608807416
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="http://192.168.1.105:1905/logo-cache/f419523bbcb3e0d71eee.webp?v=1796133157394&from=source" group-title="中央卫视",CGTN
+http://192.168.1.105:1905/609017205
+#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" tvg-logo="http://192.168.1.105:1905/logo-cache/643c13c5d1ee85d60152.webp?v=1796133157394&from=source" group-title="中央卫视",CGTN纪录
+http://192.168.1.105:1905/609006487
+#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="http://192.168.1.105:1905/logo-cache/7eb9a5ede40a0a39e2b6.webp?v=1796133157394&from=source" group-title="中央卫视",CGTN法语
+http://192.168.1.105:1905/609006476
+#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="http://192.168.1.105:1905/logo-cache/9dbfa5a0dace5d36ca4e.webp?v=1796133157394&from=source" group-title="中央卫视",CGTN俄语
+http://192.168.1.105:1905/609006446
+#EXTINF:-1 tvg-id="CGTN阿拉伯语" tvg-name="CGTN阿拉伯语" tvg-logo="http://192.168.1.105:1905/logo-cache/4fe07a6e5fb2cb4bce95.webp?v=1796133157394&from=source" group-title="中央卫视",CGTN阿拉伯语
+http://192.168.1.105:1905/609154345
+#EXTINF:-1 tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" tvg-logo="http://192.168.1.105:1905/logo-cache/82c1a15582af0320dd5b.webp?v=1796133157394&from=source" group-title="中央卫视",CGTN西班牙语
+http://192.168.1.105:1905/609006450
 #EXTINF:-1 tvg-id="36" tvg-name="辽宁卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="地方卫视",辽宁卫视
 http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227609/index.m3u8?rrsip=ltcottcdnfh.ln.chinamobile.com&zoneoffset=0&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%2C10500006445545%2C223.102.98.238%2C20260110022401%2CLNLW-H265-3500k-1080P-liaoningstv%2C10001004046892%2C-1%2C0%2C1%2C-1%2C%2C2%2CYDTV%2C%2C%2C2%2C%2C429376985%2CEND&GuardEncType=2&it=H4sIAAAAAAAAAE2OQQ6CMBREb9NlYwFLN11hTExMNQHdmm_7WwmFaosm3l4gLFzO5L3JjBE0HnZSYIGG5SwTrCy4zYU1vBBbLpjdslzfScKXCjIjGrxvB6eCmbVrXd1YmdGMU0YZF6SZ9_YenNwsqHr3d4xrmLwa46fVKE2y9AOJgnMRHYxtGOjZw_cS_YoQbNZvw9t7Ms6hgdRNBXlAqkL_hIjmGNzCSQs-IXmC7sChgh7_vFM004kfY8q7y-wAAAA
 #EXTINF:-1 tvg-id="30" tvg-name="北京卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="地方卫视",北京卫视
@@ -61,12 +93,6 @@ http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227615/index.m3u8?rrsip=lt
 http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227618/index.m3u8?rrsip=ltcottcdnfh.ln.chinamobile.com&zoneoffset=0&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%2C10500006445545%2C223.102.98.238%2C20260110024634%2CLNLW-H265-3500k-1080P-chongqingstv%2C10001004046892%2C-1%2C0%2C1%2C-1%2C%2C2%2CYDTV%2C%2C%2C2%2C%2C429376667%2CEND&GuardEncType=2&it=H4sIAAAAAAAAAE2OywrCMBRE_ybLkDQ-6iKriiBIFFrdyk16E4tpo0kr-Pe2pQuXM5wzTB_B4HEv7ZppwXK-YtyurBA7wxEF07k2fCeMJgnfKsiMGPC-6ZwK9aTdyuLOtxnNNpRTnuekmvYOHpxkM6qGVmNcwuiVGD-NQVknSz-QKDgX0UHfhI5ePHyv0S8IwWr51g3ek34KFaTnWJAHpCK0L4hYn4KbOWnBJyQvME9wqKDFP-8c6_HED6gKdZXsAAAA
 #EXTINF:-1 tvg-id="43" tvg-name="广西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangxi.png" group-title="地方卫视",广西卫视
 http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221227625/index.m3u8?rrsip=ltcottcdnfh.ln.chinamobile.com&zoneoffset=0&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%2C10500006445545%2C223.102.132.229%2C20260110061314%2CLNLW-H265-3500k-1080P-guangxistv%2C10001004046892%2C-1%2C0%2C1%2C-1%2C%2C2%2CYDTV%2C%2C%2C2%2C%2C429376673%2CEND&GuardEncType=2&it=H4sIAAAAAAAAAE2OQQ6CMBREb9NlY0uluOhKY2Ji0AR0az7lUwmFYgsk3l4gLFzO5L3JDB40Xk5KSCEQOSZSxmKv8cAq4DouCiGjJEoSEvCTOsWJBmvrzqSuXLRndnwxySmPKaOMkXyZO1swareS6dgW6Lcwaxn6qdaoylDRCQIFYzwaGGrX0buF78PbDSGYb9e60VoyLCGH0MwFeUM4urYHj-XVmZVTFdiApAfdgMEUWvzzbr6cT_wARR_m3esAAAA
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="http://192.168.1.105:1905/840120/logo-cache/9fca1dd949dc3ac7be35.png?v=1792403899586&from=source" catchup="none" group-title="香港",凤凰资讯
-http://192.168.1.105:1905/840120/fengshows-info.flv
-#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="http://192.168.1.105:1905/840120/logo-cache/17a2a0bdc9150400e64b.png?v=1792403899586&from=source" catchup="none" group-title="香港",凤凰中文
-http://192.168.1.105:1905/840120/fengshows-chinese.flv
-#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="http://192.168.1.105:1905/840120/logo-cache/0ed1631cad44391e486c.png?v=1792403899586&from=source" catchup="none" group-title="香港",凤凰香港
-http://192.168.1.105:1905/840120/fengshows-hongkong.flv
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="http://192.168.1.105:1905/logo-cache/3f439efdd8333cbd565d.webp?v=1796133157394&from=source" group-title="地方卫视",江西卫视
 http://192.168.1.105:1905/783847495
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="http://192.168.1.105:1905/logo-cache/805349f14246a73c5e8c.webp?v=1796133157394&from=source" group-title="地方卫视",陕西卫视
@@ -91,6 +117,12 @@ http://192.168.1.105:1905/956923145
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="http://192.168.1.105:1905/logo-pack/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png?v=0aaa78a90a" group-title="地方卫视",浙江卫视4K
 http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="http://192.168.1.105:1905/840120/logo-cache/9fca1dd949dc3ac7be35.png?v=1792403899586&from=source" catchup="none" group-title="香港",凤凰资讯
+http://192.168.1.105:1905/fengshows-info.flv
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="http://192.168.1.105:1905/840120/logo-cache/17a2a0bdc9150400e64b.png?v=1792403899586&from=source" catchup="none" group-title="香港",凤凰中文
+http://192.168.1.105:1905/fengshows-chinese.flv
+#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="http://192.168.1.105:1905/840120/logo-cache/0ed1631cad44391e486c.png?v=1792403899586&from=source" catchup="none" group-title="香港",凤凰香港
+http://192.168.1.105:1905/fengshows-hongkong.flv
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="http://192.168.1.105:1905/logo-cache/5809d958fecaa0daf94a.png?v=1796133157394&from=source" catchup="none" group-title="香港",香港卫视
 http://192.168.1.105:1905/relay/hkstv-live.m3u8
 #EXTINF:-1 tvg-id="TVB1" tvg-name="TVB1" tvg-logo="http://192.168.1.105:1905/logo-cache/7ffccbceaa693499c98c.png?v=1795962186739&from=source" group-title="香港",TVB1
@@ -127,3 +159,11 @@ http://211.72.174.95:8112/0.ts
 http://211.72.174.95:8115/0.ts
 #EXTINF:-1 tvg-id="公視" tvg-name="公視" tvg-logo="http://192.168.1.105:1905/logo-pack/%E5%85%AC%E8%A7%86%E9%AB%98%E6%B8%85.png?v=07beafe78f" group-title="台湾",公視
 http://211.72.174.95:8116/0.ts
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" group-title="央视超高清",CCTV4K
+http://192.151.150.154/live/cctv4k.m3u8
+#EXTINF:-1 tvg-id="CCTV8K" tvg-name="CCTV8K" group-title="央视超高清",CCTV8K
+http://192.151.150.154/live/cctv8k.m3u8
+#EXTINF:-1 tvg-id="老故事" tvg-name="老故事" tvg-logo="http://192.168.1.105:1905/logo-cache/936c5fcfe1224fd06e28.webp?v=1796133157394&from=source" group-title="央视数字",老故事
+http://192.168.1.105:1905/884121956
+#EXTINF:-1 tvg-id="发现之旅" tvg-name="发现之旅" tvg-logo="http://192.168.1.105:1905/logo-cache/fd78b31bfdffd83d05ab.webp?v=1796133157394&from=source" group-title="央视数字",发现之旅
+http://192.168.1.105:1905/624878970
